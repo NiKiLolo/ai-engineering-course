@@ -1,0 +1,20 @@
+{"timestamp": "2026-11-29T11:46:39.962301+00:00", "action": "get_equipment_status", "params": {"equipment_id": "насос в дроблении"}, "ok": false}
+{"timestamp": "2026-11-29T11:46:43.012754+00:00", "action": "get_equipment_status", "params": {"equipment_id": "PUMP-07"}, "ok": true}
+{"timestamp": "2026-11-29T11:46:46.538894+00:00", "action": "create_incident", "params": {"equipment_id": "SEP-04", "priority": "high", "role": "engineer"}, "ok": true}
+{"timestamp": "2026-11-29T11:46:48.631071+00:00", "action": "create_incident", "params": {"equipment_id": "PUMP-07", "priority": "urgent", "role": "engineer"}, "ok": false}
+{"timestamp": "2026-11-29T11:46:50.704267+00:00", "action": "create_incident", "params": {"equipment_id": "SEP-04", "priority": "high", "role": "viewer"}, "ok": false}
+{"timestamp": "2026-11-29T11:46:52.803126+00:00", "action": "create_incident", "params": {"equipment_id": "CONV-99", "priority": "high", "role": "engineer"}, "ok": false}
+{"timestamp": "2026-11-29T11:46:56.508793+00:00", "action": "get_equipment_status", "params": {"equipment_id": "PUMP-07"}, "ok": false}
+{"timestamp": "2026-11-29T11:46:58.284083+00:00", "action": "get_equipment_status", "params": {"equipment_id": "PUMP-07"}, "ok": true}
+{"timestamp": "2026-11-29T11:46:58.291034+00:00", "action": "get_equipment_status", "params": {"equipment_id": "CONV-09"}, "ok": true}
+{"timestamp": "2026-11-29T11:46:58.295166+00:00", "action": "create_incident", "params": {"equipment_id": "PUMP-07", "priority": "urgent", "role": "engineer"}, "ok": false}
+{"timestamp": "2026-11-29T11:55:30.387795+00:00", "action": "get_equipment_status", "params": {"equipment_id": "насос в дроблении"}, "ok": false}
+{"timestamp": "2026-11-29T11:55:32.350530+00:00", "action": "get_equipment_status", "params": {"equipment_id": "PUMP-07"}, "ok": true}
+{"timestamp": "2026-11-29T11:55:35.817896+00:00", "action": "create_incident", "params": {"equipment_id": "SEP-04", "priority": "high", "role": "engineer"}, "ok": true}
+{"timestamp": "2026-11-29T11:55:37.985743+00:00", "action": "create_incident", "params": {"equipment_id": "PUMP-07", "priority": "urgent", "role": "engineer"}, "ok": false}
+{"timestamp": "2026-11-29T11:55:40.221008+00:00", "action": "create_incident", "params": {"equipment_id": "SEP-04", "priority": "high", "role": "viewer"}, "ok": false}
+{"timestamp": "2026-11-29T11:55:42.339878+00:00", "action": "create_incident", "params": {"equipment_id": "CONV-99", "priority": "high", "role": "engineer"}, "ok": false}
+{"timestamp": "2026-11-29T11:55:44.387716+00:00", "action": "get_equipment_status", "params": {"equipment_id": "PUMP-07"}, "ok": false}
+{"timestamp": "2026-11-29T11:55:45.830233+00:00", "action": "get_equipment_status", "params": {"equipment_id": "PUMP-07"}, "ok": true}
+{"timestamp": "2026-11-29T11:55:45.832306+00:00", "action": "get_equipment_status", "params": {"equipment_id": "CONV-09"}, "ok": true}
+{"timestamp": "2026-11-29T11:55:45.835506+00:00", "action": "create_incident", "params": {"equipment_id": "PUMP-07", "priority": "urgent", "role": "engineer"}, "ok": false}
