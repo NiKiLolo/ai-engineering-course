@@ -1,2 +1,3 @@
 -r module_01/requirements.txt
 -r module_02/requirements.txt
+-r module_03/requirements.txt
