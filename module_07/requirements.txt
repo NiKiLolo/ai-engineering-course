@@ -1,0 +1,4 @@
+langchain-core==1.8.5
+langchain-gigachat==0.5.1
+gigachat==0.2.4
+python-dotenv==1.2.4
