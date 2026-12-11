@@ -1,0 +1,18 @@
+[
+  {
+    "id": "a0acd9c5",
+    "equipment_id": "SEP-04",
+    "description": "течёт масло",
+    "priority": "high",
+    "status": "open",
+    "created_at": "2026-11-29T11:46:46.535873+00:00"
+  },
+  {
+    "id": "381275f7",
+    "equipment_id": "SEP-04",
+    "description": "течёт масло",
+    "priority": "high",
+    "status": "open",
+    "created_at": "2026-11-29T11:55:35.816140+00:00"
+  }
+]
