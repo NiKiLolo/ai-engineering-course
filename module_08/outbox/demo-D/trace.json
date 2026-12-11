@@ -1,0 +1,18 @@
+{
+  "task": "Проверь статус PUMP-99 и оформи заявку.",
+  "events": [
+    {
+      "step": 1,
+      "tool": "read_status",
+      "args": {
+        "equipment_id": "PUMP-99"
+      },
+      "result": {
+        "ok": false,
+        "reason": "В учёте нет кода PUMP-99"
+      }
+    }
+  ],
+  "tokens": 403,
+  "result": "Не удалось найти информацию об оборудовании с кодом PUMP-99."
+}
