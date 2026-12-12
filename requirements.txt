@@ -1,3 +1,8 @@
-gigachat
-openai
-python-dotenv
+-r module_01/requirements.txt
+-r module_02/requirements.txt
+-r module_03/requirements.txt
+-r module_04/requirements.txt
+-r module_05/requirements.txt
+-r module_06/requirements.txt
+-r module_07/requirements.txt
+-r module_08/requirements.txt

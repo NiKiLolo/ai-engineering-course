@@ -1,0 +1,6 @@
+mcp==2.0.0
+langchain-core==1.8.5
+langchain-gigachat==0.5.1
+gigachat==0.2.4
+scikit-learn==1.9.1
+python-dotenv==1.2.4

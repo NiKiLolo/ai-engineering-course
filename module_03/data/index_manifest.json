@@ -1,0 +1,13 @@
+{
+  "alias": "promtech",
+  "collection": "promtech_chunks_20261126_190529",
+  "built_at": "2026-11-26 19:05:36",
+  "model": "paraphrase-multilingual-MiniLM-L12-v2",
+  "vector_size": 384,
+  "chunk_size": 600,
+  "overlap": 150,
+  "documents": 28,
+  "records": 176,
+  "chunks": 919,
+  "corpus_fingerprint": "398b37e8b89614f0"
+}
